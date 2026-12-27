@@ -49,4 +49,6 @@ My thanks to the LiveWell team for their engagement throughout the studio, to ou
 
 The reader presents a series of theoretical lenses and provocations intended to help students question the relationships that emerging wearable products create between bodies, intelligence, care and autonomy.
 
+[**Download the Project Reader (PDF, 8.8 MB)**](/files/pdf/teaching-materials/LiveWell%20%E2%80%94%20xAnticipating%20Change%20%20Project%20Reader%20for%20Screen%20v2.pdf)
+
 [Back to Teaching](/teaching/)
