@@ -35,7 +35,7 @@ Sustainability and Societal Challenges
 * Design for Refugees — 2016, Design Studio IV–V. Conducted in cooperation with the Istanbul-based NGO Small Projects Istanbul. Students investigated challenges encountered by Syrian refugees and by the NGO providing services to them, and developed product-based interventions.
 * Frugal Innovation: Design for K–12 Education — 2017, Product Design Studio IV. A studio exploring low-resource innovation and accessible educational products.
 * Urban Food Cycle from a Circular Design Perspective — 2018. A systems-oriented studio examining food production, distribution, consumption and waste through circular design principles.
-* Anticipating Change — 2026. In collaboration with LiveWell, a design studio exploring how AI-enabled wearable products can help people recognise, anticipate and respond to changes in their everyday health, while critically examining the relationships between technology, embodiment and personal autonomy.
+* [Anticipating Change](/studio/anticipating-change/) — 2026. In collaboration with LiveWell, a design studio exploring how AI-enabled wearable products can help people recognise, anticipate and respond to changes in their everyday health, while critically examining the relationships between technology, embodiment and personal autonomy.
 
 More recent studio teaching has increasingly incorporated circular economy, systems mapping, contextual inquiry, strategic intervention and collaboration with external organizations.
 
